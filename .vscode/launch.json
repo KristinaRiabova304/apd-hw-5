@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:apd-hw-5-main}",
+            "name": "Debug ShopDemo",
+            "target": "ShopDemo",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug ShopDemo"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:apd-hw-5-main}",
+            "name": "Release ShopDemo",
+            "target": "ShopDemo",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release ShopDemo"
+        }
+    ]
+}
